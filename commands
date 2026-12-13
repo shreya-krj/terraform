@@ -1,0 +1,13 @@
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+terraform apply
+
+terraform plan
+terraform apply
+terraform state list
+terraform show
+terraform destroy
+
+localhost:8082
